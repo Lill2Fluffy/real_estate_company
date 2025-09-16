@@ -1,6 +1,7 @@
 # Исключить вирутальное окружение 
-venv/
 .env
+/venv_new
+/venv
 
 # Исключить кэш Python
 _pycache_/
